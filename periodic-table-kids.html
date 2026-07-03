@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Element Explorer</title>
+  <link rel="stylesheet" href="periodic-table-kids.css">
+</head>
+<body>
+  <div class="atom-bg" aria-hidden="true">
+    <span></span>
+    <span></span>
+    <span></span>
+  </div>
+  <main class="app-shell">
+    <header class="topbar">
+      <div>
+        <p class="eyebrow">Science classroom</p>
+        <h1>Element Explorer</h1>
+      </div>
+      <div class="search-wrap">
+        <label for="search">Search</label>
+        <input id="search" type="search" placeholder="Name, symbol, or number">
+      </div>
+    </header>
+
+    <section class="workspace">
+      <aside class="panel">
+        <div class="selected-card" id="selectedCard"></div>
+        <div class="controls">
+          <h2>Families</h2>
+          <div class="filter-grid" id="filters"></div>
+        </div>
+        <div class="controls">
+          <h2>States</h2>
+          <div class="state-grid" id="stateFilters"></div>
+        </div>
+      </aside>
+
+      <section class="table-area" aria-label="Periodic table">
+        <div class="legend" id="legend"></div>
+        <div class="periodic-table" id="periodicTable"></div>
+      </section>
+    </section>
+  </main>
+
+  <script src="periodic-table-kids.js"></script>
+</body>
+</html>
